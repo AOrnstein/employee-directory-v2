@@ -5,6 +5,8 @@ export default app;
 import employees from "#db/employees";
 import employeesRouter from "#api/employees";
 
+app.use(express.json());
+
 app.get("/", (req, res) => {
   res.send("Hello employees!");
 });
